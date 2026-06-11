@@ -1,0 +1,514 @@
+{
+  "topic": "Remote Work",
+  "generated_with": "offline",
+  "stats": {
+    "ok": 6,
+    "failed": 0,
+    "empty": 0,
+    "duplicate": 0,
+    "claims": 28,
+    "groups": 23,
+    "conflicts": 1
+  },
+  "sources": [
+    {
+      "source": "samples/inputs\\01_remote_work_benefits.txt",
+      "title": "01_remote_work_benefits",
+      "status": "ok",
+      "length": 494,
+      "word_count": 70,
+      "content_hash": "a49aa8bcae8f820849caa60f43b188312aace370a185c2f078a543338a93d1ed",
+      "error": null,
+      "claims": [
+        {
+          "id": "s0-c0",
+          "claim": "Remote work significantly increases overall employee productivity for most knowledge teams.",
+          "quote": "Remote work significantly increases overall employee productivity for most knowledge teams.",
+          "confidence": 0.957
+        },
+        {
+          "id": "s0-c1",
+          "claim": "Employees who work from home save an average of fifty minutes of commuting time every single day.",
+          "quote": "Employees who work from home save an average of fifty minutes of commuting time every single day.",
+          "confidence": 0.968
+        },
+        {
+          "id": "s0-c2",
+          "claim": "The reduction in commuting also lowers transportation costs and carbon emissions across large organizations.",
+          "quote": "The reduction in commuting also lowers transportation costs and carbon emissions across large organizations.",
+          "confidence": 0.981
+        },
+        {
+          "id": "s0-c3",
+          "claim": "Many workers report higher job satisfaction when they can choose their own daily working hours.",
+          "quote": "Many workers report higher job satisfaction when they can choose their own daily working hours.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s0-c4",
+          "claim": "Companies that adopted permanent remote policies observed lower office rental and utility expenses.",
+          "quote": "Companies that adopted permanent remote policies observed lower office rental and utility expenses.",
+          "confidence": 0.982
+        }
+      ]
+    },
+    {
+      "source": "samples/inputs\\02_remote_work_drawbacks.txt",
+      "title": "02_remote_work_drawbacks",
+      "status": "ok",
+      "length": 483,
+      "word_count": 69,
+      "content_hash": "c6a76564ce765d2ce4f38bfc14f8da5586ef32acff21e818bdd8a016fa680218",
+      "error": null,
+      "claims": [
+        {
+          "id": "s1-c0",
+          "claim": "Remote work clearly decreases overall employee productivity for most knowledge teams.",
+          "quote": "Remote work clearly decreases overall employee productivity for most knowledge teams.",
+          "confidence": 0.942
+        },
+        {
+          "id": "s1-c1",
+          "claim": "Workers who stay at home still save almost an hour of daily commuting time every day.",
+          "quote": "Workers who stay at home still save almost an hour of daily commuting time every day.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s1-c2",
+          "claim": "Isolation and loneliness are common problems reported by employees who rarely visit a physical office.",
+          "quote": "Isolation and loneliness are common problems reported by employees who rarely visit a physical office.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s1-c3",
+          "claim": "Collaboration and spontaneous brainstorming become much harder when product teams are fully distributed.",
+          "quote": "Collaboration and spontaneous brainstorming become much harder when product teams are fully distributed.",
+          "confidence": 0.967
+        },
+        {
+          "id": "s1-c4",
+          "claim": "Managers find it more difficult to monitor performance and maintain accountability across remote teams.",
+          "quote": "Managers find it more difficult to monitor performance and maintain accountability across remote teams.",
+          "confidence": 0.948
+        }
+      ]
+    },
+    {
+      "source": "samples/inputs\\03_hybrid_model.txt",
+      "title": "03_hybrid_model",
+      "status": "ok",
+      "length": 473,
+      "word_count": 72,
+      "content_hash": "13aacc677804d34d93a6186b0247a2fe58e5eb064e374f716e08e9826d0772cc",
+      "error": null,
+      "claims": [
+        {
+          "id": "s2-c0",
+          "claim": "Hybrid work models combine the flexibility of remote work with the collaboration of office time.",
+          "quote": "Hybrid work models combine the flexibility of remote work with the collaboration of office time.",
+          "confidence": 0.938
+        },
+        {
+          "id": "s2-c1",
+          "claim": "Most studies suggest that two or three office days per week deliver the best outcomes.",
+          "quote": "Most studies suggest that two or three office days per week deliver the best outcomes.",
+          "confidence": 0.958
+        },
+        {
+          "id": "s2-c2",
+          "claim": "Employees strongly value the ability to choose their own working hours under hybrid arrangements.",
+          "quote": "Employees strongly value the ability to choose their own working hours under hybrid arrangements.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s2-c3",
+          "claim": "Reduced commuting on remote days lowers transportation costs for the average office worker.",
+          "quote": "Reduced commuting on remote days lowers transportation costs for the average office worker.",
+          "confidence": 0.938
+        },
+        {
+          "id": "s2-c4",
+          "claim": "Hybrid schedules can create scheduling conflicts when teams come into the office on different days.",
+          "quote": "Hybrid schedules can create scheduling conflicts when teams come into the office on different days.",
+          "confidence": 0.924
+        }
+      ]
+    },
+    {
+      "source": "samples/inputs\\04_productivity_study.txt",
+      "title": "04_productivity_study",
+      "status": "ok",
+      "length": 484,
+      "word_count": 69,
+      "content_hash": "996bef84c737c7168b4b96b511ad2044adf5b1fb2935f8beadb052bb297d8edb",
+      "error": null,
+      "claims": [
+        {
+          "id": "s3-c0",
+          "claim": "A large field experiment found that remote work increased measured productivity by about thirteen percent.",
+          "quote": "A large field experiment found that remote work increased measured productivity by about thirteen percent.",
+          "confidence": 0.943
+        },
+        {
+          "id": "s3-c1",
+          "claim": "The same study reported that attrition among remote employees fell by almost fifty percent.",
+          "quote": "The same study reported that attrition among remote employees fell by almost fifty percent.",
+          "confidence": 0.918
+        },
+        {
+          "id": "s3-c2",
+          "claim": "Remote employees took shorter breaks and used fewer sick days than their in-office counterparts.",
+          "quote": "Remote employees took shorter breaks and used fewer sick days than their in-office counterparts.",
+          "confidence": 0.943
+        },
+        {
+          "id": "s3-c3",
+          "claim": "However, some remote workers later asked to return because of growing social isolation.",
+          "quote": "However, some remote workers later asked to return because of growing social isolation.",
+          "confidence": 0.951
+        },
+        {
+          "id": "s3-c4",
+          "claim": "Quiet home environments allowed many participants to concentrate better on focused individual tasks.",
+          "quote": "Quiet home environments allowed many participants to concentrate better on focused individual tasks.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "source": "samples/inputs\\05_overlapping_summary.html",
+      "title": "Remote Work: Quick Summary",
+      "status": "ok",
+      "length": 436,
+      "word_count": 64,
+      "content_hash": "795b10549b63efe15eff175372a98cdfc39ee2ca14bba08627ad64d3ca7afff1",
+      "error": null,
+      "claims": [
+        {
+          "id": "s4-c0",
+          "claim": "Employees who work from home save an average of fifty minutes of commuting time every single day.",
+          "quote": "Employees who work from home save an average of fifty minutes of commuting time every single day.",
+          "confidence": 0.986
+        },
+        {
+          "id": "s4-c1",
+          "claim": "Remote work significantly increases overall employee productivity for most knowledge teams.",
+          "quote": "Remote work significantly increases overall employee productivity for most knowledge teams.",
+          "confidence": 0.974
+        },
+        {
+          "id": "s4-c2",
+          "claim": "Lower commuting requirements reduce transportation costs and carbon emissions for big organizations.",
+          "quote": "Lower commuting requirements reduce transportation costs and carbon emissions for big organizations.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s4-c3",
+          "claim": "Allowing staff to set their own working hours tends to improve their overall job satisfaction.",
+          "quote": "Allowing staff to set their own working hours tends to improve their overall job satisfaction.",
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "source": "samples/inputs\\06_security_costs.txt",
+      "title": "06_security_costs",
+      "status": "ok",
+      "length": 415,
+      "word_count": 56,
+      "content_hash": "c383f26b90e2c73a966beb10a6ff4b30e802b33eabb7a51a232ff15e2ae7d28c",
+      "error": null,
+      "claims": [
+        {
+          "id": "s5-c0",
+          "claim": "Remote work introduces new cybersecurity risks because employees connect from unsecured home networks.",
+          "quote": "Remote work introduces new cybersecurity risks because employees connect from unsecured home networks.",
+          "confidence": 0.963
+        },
+        {
+          "id": "s5-c1",
+          "claim": "Organizations must invest in virtual private networks and endpoint protection for distributed teams.",
+          "quote": "Organizations must invest in virtual private networks and endpoint protection for distributed teams.",
+          "confidence": 0.998
+        },
+        {
+          "id": "s5-c2",
+          "claim": "Data breaches can become more frequent when sensitive files are accessed outside the corporate firewall.",
+          "quote": "Data breaches can become more frequent when sensitive files are accessed outside the corporate firewall.",
+          "confidence": 1.0
+        },
+        {
+          "id": "s5-c3",
+          "claim": "Clear security policies and regular employee training reduce the likelihood of remote work data incidents.",
+          "quote": "Clear security policies and regular employee training reduce the likelihood of remote work data incidents.",
+          "confidence": 0.968
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g0",
+      "theme": "Remote work significantly increases overall employee productivity for most knowledge teams.",
+      "conflicting": true,
+      "sources": [
+        "samples/inputs\\01_remote_work_benefits.txt",
+        "samples/inputs\\02_remote_work_drawbacks.txt",
+        "samples/inputs\\05_overlapping_summary.html"
+      ],
+      "claim_ids": [
+        "s0-c0",
+        "s1-c0",
+        "s4-c1"
+      ]
+    },
+    {
+      "id": "g1",
+      "theme": "Workers who stay at home still save almost an hour of daily commuting time every day.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\01_remote_work_benefits.txt",
+        "samples/inputs\\02_remote_work_drawbacks.txt",
+        "samples/inputs\\05_overlapping_summary.html"
+      ],
+      "claim_ids": [
+        "s0-c1",
+        "s1-c1",
+        "s4-c0"
+      ]
+    },
+    {
+      "id": "g2",
+      "theme": "Lower commuting requirements reduce transportation costs and carbon emissions for big organizations.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\01_remote_work_benefits.txt",
+        "samples/inputs\\05_overlapping_summary.html"
+      ],
+      "claim_ids": [
+        "s0-c2",
+        "s4-c2"
+      ]
+    },
+    {
+      "id": "g3",
+      "theme": "Many workers report higher job satisfaction when they can choose their own daily working hours.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\01_remote_work_benefits.txt"
+      ],
+      "claim_ids": [
+        "s0-c3"
+      ]
+    },
+    {
+      "id": "g4",
+      "theme": "Companies that adopted permanent remote policies observed lower office rental and utility expenses.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\01_remote_work_benefits.txt"
+      ],
+      "claim_ids": [
+        "s0-c4"
+      ]
+    },
+    {
+      "id": "g5",
+      "theme": "Isolation and loneliness are common problems reported by employees who rarely visit a physical office.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\02_remote_work_drawbacks.txt"
+      ],
+      "claim_ids": [
+        "s1-c2"
+      ]
+    },
+    {
+      "id": "g6",
+      "theme": "Collaboration and spontaneous brainstorming become much harder when product teams are fully distributed.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\02_remote_work_drawbacks.txt"
+      ],
+      "claim_ids": [
+        "s1-c3"
+      ]
+    },
+    {
+      "id": "g7",
+      "theme": "Managers find it more difficult to monitor performance and maintain accountability across remote teams.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\02_remote_work_drawbacks.txt"
+      ],
+      "claim_ids": [
+        "s1-c4"
+      ]
+    },
+    {
+      "id": "g8",
+      "theme": "Hybrid work models combine the flexibility of remote work with the collaboration of office time.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\03_hybrid_model.txt"
+      ],
+      "claim_ids": [
+        "s2-c0"
+      ]
+    },
+    {
+      "id": "g9",
+      "theme": "Most studies suggest that two or three office days per week deliver the best outcomes.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\03_hybrid_model.txt"
+      ],
+      "claim_ids": [
+        "s2-c1"
+      ]
+    },
+    {
+      "id": "g10",
+      "theme": "Employees strongly value the ability to choose their own working hours under hybrid arrangements.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\03_hybrid_model.txt"
+      ],
+      "claim_ids": [
+        "s2-c2"
+      ]
+    },
+    {
+      "id": "g11",
+      "theme": "Reduced commuting on remote days lowers transportation costs for the average office worker.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\03_hybrid_model.txt"
+      ],
+      "claim_ids": [
+        "s2-c3"
+      ]
+    },
+    {
+      "id": "g12",
+      "theme": "Hybrid schedules can create scheduling conflicts when teams come into the office on different days.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\03_hybrid_model.txt"
+      ],
+      "claim_ids": [
+        "s2-c4"
+      ]
+    },
+    {
+      "id": "g13",
+      "theme": "A large field experiment found that remote work increased measured productivity by about thirteen percent.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\04_productivity_study.txt"
+      ],
+      "claim_ids": [
+        "s3-c0"
+      ]
+    },
+    {
+      "id": "g14",
+      "theme": "The same study reported that attrition among remote employees fell by almost fifty percent.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\04_productivity_study.txt"
+      ],
+      "claim_ids": [
+        "s3-c1"
+      ]
+    },
+    {
+      "id": "g15",
+      "theme": "Remote employees took shorter breaks and used fewer sick days than their in-office counterparts.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\04_productivity_study.txt"
+      ],
+      "claim_ids": [
+        "s3-c2"
+      ]
+    },
+    {
+      "id": "g16",
+      "theme": "However, some remote workers later asked to return because of growing social isolation.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\04_productivity_study.txt"
+      ],
+      "claim_ids": [
+        "s3-c3"
+      ]
+    },
+    {
+      "id": "g17",
+      "theme": "Quiet home environments allowed many participants to concentrate better on focused individual tasks.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\04_productivity_study.txt"
+      ],
+      "claim_ids": [
+        "s3-c4"
+      ]
+    },
+    {
+      "id": "g18",
+      "theme": "Allowing staff to set their own working hours tends to improve their overall job satisfaction.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\05_overlapping_summary.html"
+      ],
+      "claim_ids": [
+        "s4-c3"
+      ]
+    },
+    {
+      "id": "g19",
+      "theme": "Remote work introduces new cybersecurity risks because employees connect from unsecured home networks.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\06_security_costs.txt"
+      ],
+      "claim_ids": [
+        "s5-c0"
+      ]
+    },
+    {
+      "id": "g20",
+      "theme": "Organizations must invest in virtual private networks and endpoint protection for distributed teams.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\06_security_costs.txt"
+      ],
+      "claim_ids": [
+        "s5-c1"
+      ]
+    },
+    {
+      "id": "g21",
+      "theme": "Data breaches can become more frequent when sensitive files are accessed outside the corporate firewall.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\06_security_costs.txt"
+      ],
+      "claim_ids": [
+        "s5-c2"
+      ]
+    },
+    {
+      "id": "g22",
+      "theme": "Clear security policies and regular employee training reduce the likelihood of remote work data incidents.",
+      "conflicting": false,
+      "sources": [
+        "samples/inputs\\06_security_costs.txt"
+      ],
+      "claim_ids": [
+        "s5-c3"
+      ]
+    }
+  ]
+}
