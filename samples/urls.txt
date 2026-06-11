@@ -1,0 +1,11 @@
+# Real public URLs for the live-fetch / --llm demo (Wikipedia is scrape-friendly).
+# Run:
+#   python run.py --urls samples/urls.txt --topic "remote work" --llm --out samples/outputs_live
+#
+# Note: "Telecommuting" redirects to "Remote work", so the agent will flag the
+# second one as duplicate content — a nice live demonstration of dedup.
+https://en.wikipedia.org/wiki/Remote_work
+https://en.wikipedia.org/wiki/Telecommuting
+https://en.wikipedia.org/wiki/Hybrid_work
+https://en.wikipedia.org/wiki/Coworking
+https://en.wikipedia.org/wiki/Digital_nomad

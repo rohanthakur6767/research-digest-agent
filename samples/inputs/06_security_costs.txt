@@ -1,0 +1,4 @@
+Remote work introduces new cybersecurity risks because employees connect from unsecured home networks.
+Organizations must invest in virtual private networks and endpoint protection for distributed teams.
+Data breaches can become more frequent when sensitive files are accessed outside the corporate firewall.
+Clear security policies and regular employee training reduce the likelihood of remote work data incidents.
