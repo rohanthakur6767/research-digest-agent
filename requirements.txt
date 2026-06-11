@@ -1,0 +1,9 @@
+# Core (offline engine) — uses Python's stdlib html.parser, no lxml needed
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Optional — only needed for the --llm engine
+openai>=1.30
+
+# Dev / tests
+pytest>=8.0
